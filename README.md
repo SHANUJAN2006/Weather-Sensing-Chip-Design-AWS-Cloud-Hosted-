@@ -2,7 +2,11 @@
 
 A custom digital ASIC chip design written in **Verilog** to help **farmers** monitor weather conditions and predict rainfall changes, built using the **Tiny Tapeout** open-source silicon design flow.
 
-- [Read the full technical documentation](docs/info.md)
+🌐 **Live Cloud Deployment (AWS Amplify):** [View Project Website on AWS](https://amplifyapp.com)  
+📄 **Documentation:** [Read the full technical documentation](docs/info.md)
+
+## Cloud Hosting & Deployment
+This project's web interface and pinout overview are hosted on **Amazon Web Services (AWS Cloud)** using **AWS Amplify** with continuous deployment (CI/CD) connected directly to this GitHub repository.
 
 ## Purpose & Social Impact
 Agriculture heavily depends on timely weather and rainfall information. This dedicated hardware chip is designed to process environmental sensor data efficiently, enabling low-power, real-time weather monitoring and rainfall alerts tailored for agricultural use.
@@ -12,10 +16,11 @@ Agriculture heavily depends on timely weather and rainfall information. This ded
 - **Hardware Description:** Written entirely in synthesizable **Verilog HDL**.
 - **ASIC & Silicon Ready:** Configured for the Tiny Tapeout open-source chip manufacturing workflow (GDSII generation).
 - **Verified Logic:** Includes automated simulation testbenches and FPGA verification workflows.
+- **AWS Cloud Integration:** Automated web hosting and live updates deployed via AWS Amplify.
 
 ## Repository Structure
 - `src/` — Core Verilog source files for the weather sensing and prediction logic.
 - `test/` — Simulation testbenches to verify chip behavior.
 - `docs/` — Technical specifications and pinout documentation (`info.md`).
 - `info.yaml` — Tiny Tapeout project configuration and pin mapping.
-
+- `index.html` — Web interface deployed on AWS Amplify.
