@@ -4,6 +4,7 @@ A custom digital ASIC chip design written in **Verilog** to help **farmers** mon
 
 🌐 **Live Cloud Deployment (AWS Amplify):** [View Project Website on AWS](https://main.d3i6gheyebes96.amplifyapp.com/)  
 📄 **Documentation:** [Read the full technical documentation](docs/info.md)
+
 3D CHIP DESIGN GITHUB LINK https://shanujan2006.github.io/Weather-Sensing-Chip-Design-AWS-Cloud-Hosted-/
      
 ## Cloud Hosting & Deployment
