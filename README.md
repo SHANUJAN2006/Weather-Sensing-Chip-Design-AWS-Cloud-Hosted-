@@ -29,7 +29,7 @@ Agriculture heavily depends on timely weather and rainfall information. This ded
 - `info.yaml` — Tiny Tapeout project configuration and pin mapping.
 - `index.html` — Web interface deployed on AWS Amplify.
 
--  ##Simulation & Timing Waveform Verification
+-  ## Simulation & Timing Waveform Verification
 - <img width="1366" height="768" alt="Screenshot (397)" src="https://github.com/user-attachments/assets/9b8b7e17-b915-477c-b775-fb8b3333b971" />
 
 
