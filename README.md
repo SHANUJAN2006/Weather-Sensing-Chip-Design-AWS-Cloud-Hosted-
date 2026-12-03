@@ -32,5 +32,8 @@ Agriculture heavily depends on timely weather and rainfall information. This ded
 -  ## Simulation & Timing Waveform Verification
 - <img width="1366" height="768" alt="Screenshot (397)" src="https://github.com/user-attachments/assets/9b8b7e17-b915-477c-b775-fb8b3333b971" />
 
+<img width="1366" height="768" alt="Screenshot (736)" src="https://github.com/user-attachments/assets/ebf93da8-49a7-4947-abf2-0fe5b1ffffbd" />
+
+
 
 
