@@ -4,6 +4,7 @@ A custom digital ASIC chip design written in **Verilog** to help **farmers** mon
 
 🌐 **Live Cloud Deployment (AWS Amplify):** [View Project Website on AWS](https://main.d3i6gheyebes96.amplifyapp.com/)  
 📄 **Documentation:** [Read the full technical documentation](docs/info.md)
+
 🌐 doi number: https://doi.org/10.5281/zenodo.24820416
 
 
